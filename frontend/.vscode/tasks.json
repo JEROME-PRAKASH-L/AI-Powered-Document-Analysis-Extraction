@@ -1,0 +1,12 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Frontend: Run Next.js",
+			"type": "shell",
+			"command": "npm install && npm run dev",
+			"isBackground": true,
+			"group": "build"
+		}
+	]
+}
